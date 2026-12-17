@@ -30,7 +30,6 @@ const studentsSlice = createSlice({
                     (max, student) => (student.id > max ? student.id : max),
                     0
                 )
-
                 state.students.push({
                     ...action.payload,
                     id: maxId + 1,
