@@ -10,17 +10,7 @@ import heroImg from '../assets/hero.png'
 
 function HomePage() {
     const navigate = useNavigate()
-<<<<<<< HEAD
     const [demoOpen, setDemoOpen] = useState(false)
-=======
-    return (
-        <div>
-            <h1>Добро пожаловать</h1>
-            <p>Пожалуйста, авторизуйтесь</p>
-            <button onClick={() => navigate('/login')}>
-                Войти по логину
-            </button>
->>>>>>> 05df41042215582a40e6b2e869347e9b2a810e99
 
     return (
         <Box
